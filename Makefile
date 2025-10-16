@@ -1,6 +1,6 @@
 CC=gcc
-LDFLAGS=-lSDL2main -lSDL2 -lm -g
-CFLAGS=-I. -Wall -g
+LDFLAGS=-lSDL2main -lSDL2 -lm
+CFLAGS=-I. -Wall -O3 -march=native
 DEPS=src/peripherals.h
 BUILDDIR=./build
 SRCDIR=./src
